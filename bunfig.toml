@@ -1,4 +1,4 @@
-# `bun lint` and `bun fmt` (Bun canary).
+# `bun lint` and `bun fmt`.
 
 [lint]
 maxWarnings = 0
