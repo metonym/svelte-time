@@ -65,7 +65,8 @@ files = ["tests/**"]
 [svelte-lint]
 # `svelte/compiler`: the compiler's own warnings, such as a scoped selector
 # that matches nothing, which Svelte drops from the CSS without a word.
-rules = { "svelte/compiler" = "error" }
+# The package exports actions, so the tests and examples use `use:`.
+rules = { "svelte/compiler" = "error", "svelte/action_deprecated" = "off" }
 
 [fmt]
 # Markdown and YAML stay hand-formatted.
